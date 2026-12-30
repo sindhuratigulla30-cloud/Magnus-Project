@@ -1,0 +1,76 @@
+
+.links-page {
+  padding: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.links-page h2 {
+  color: #263b63;
+  margin-bottom: 8px;
+}
+
+.links-description {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.links-section {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 18px;
+  border: 1px solid #e1e5eb;
+  border-radius: 8px;
+}
+
+.links-section h3 {
+  color: #263b63;
+  margin-bottom: 10px;
+}
+
+.links-section p {
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.links-section a {
+  display: inline-block;
+  color: #1769aa;
+  margin: 5px 18px 5px 0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.links-section a:hover {
+  color: #0b3d75;
+  text-decoration: underline;
+}
+
+.links-section .download-link {
+  background: #263b63;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.links-section .download-link:hover {
+  background: #172a4d;
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .links-page {
+    padding: 15px;
+  }
+
+  .links-section {
+    padding: 15px;
+  }
+
+  .links-section a {
+    display: block;
+    margin: 10px 0;
+  }
+}

@@ -1,0 +1,75 @@
+
+.collapsible-page {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.collapsible-page h2 {
+  color: #263238;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.collapsible-description {
+  color: #718096;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.accordion {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.accordion-item:last-child {
+  border-bottom: none;
+}
+
+.accordion-header {
+  width: 100%;
+  padding: 17px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: none;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.accordion-header:hover {
+  background: #eef4fa;
+}
+
+.accordion-icon {
+  font-size: 22px;
+  color: #1769aa;
+}
+
+.accordion-content {
+  padding: 18px 20px;
+  background: #ffffff;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .collapsible-page {
+    padding: 18px;
+  }
+
+  .accordion-header {
+    padding: 15px;
+  }
+}

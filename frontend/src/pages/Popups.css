@@ -1,0 +1,141 @@
+
+.popups-page {
+  padding: 25px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.popups-heading {
+  margin-bottom: 25px;
+}
+
+.popups-heading h2 {
+  color: #263238;
+  margin-bottom: 8px;
+}
+
+.popups-heading p,
+.popup-section p {
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.popup-section {
+  padding: 22px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.popup-section h3 {
+  color: #344054;
+  margin-bottom: 10px;
+}
+
+.popup-btn {
+  margin-top: 15px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 5px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.popup-btn:hover {
+  background: #1d4ed8;
+}
+
+.popup-feedback {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.popup-info {
+  margin-top: 18px;
+  padding: 18px;
+  border-left: 4px solid #2563eb;
+  border-radius: 5px;
+  background: #eff6ff;
+}
+
+.popup-info h4 {
+  margin-bottom: 8px;
+  color: #1e40af;
+}
+
+.popup-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.popup-modal {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.popup-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.popup-modal-header h3 {
+  color: #263238;
+}
+
+.popup-close {
+  border: none;
+  background: transparent;
+  color: #667085;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.popup-modal-body {
+  padding: 22px;
+  color: #475467;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.popup-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px 22px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.popup-modal-footer .popup-btn {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .popups-page {
+    padding: 15px;
+  }
+
+  .popup-section {
+    padding: 16px;
+  }
+
+  .popup-modal-header,
+  .popup-modal-body,
+  .popup-modal-footer {
+    padding: 15px;
+  }
+}

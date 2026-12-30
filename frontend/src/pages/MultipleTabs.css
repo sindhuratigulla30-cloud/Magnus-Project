@@ -1,0 +1,91 @@
+
+.multiple-tabs-page {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.multiple-tabs-page h2 {
+  color: #263238;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.tabs-description {
+  color: #718096;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.tabs-container {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.tabs-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  background: #f1f5f9;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tab-button {
+  padding: 13px 22px;
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+
+.tab-button:hover {
+  background: #e2e8f0;
+}
+
+.tab-button.active {
+  color: #1769aa;
+  background: #ffffff;
+  border-bottom-color: #1769aa;
+}
+
+.tab-content {
+  padding: 25px;
+  min-height: 180px;
+}
+
+.tab-content h3 {
+  color: #174a82;
+  margin-bottom: 10px;
+}
+
+.tab-subtitle {
+  color: #718096;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.tab-text {
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+@media (max-width: 600px) {
+  .multiple-tabs-page {
+    padding: 18px;
+  }
+
+  .tab-button {
+    flex: 1;
+    padding: 12px;
+  }
+
+  .tab-content {
+    padding: 18px;
+  }
+}

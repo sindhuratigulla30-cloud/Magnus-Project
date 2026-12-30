@@ -1,0 +1,97 @@
+
+.iframes-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+.iframes-page h2 {
+  color: #263b63;
+  margin-bottom: 8px;
+}
+
+.iframes-description {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.iframe-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.iframe-tabs button,
+.iframe-url-form button {
+  padding: 11px 20px;
+  background: #e8edf5;
+  color: #263b63;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.iframe-tabs button.active,
+.iframe-url-form button {
+  background: #263b63;
+  color: white;
+}
+
+.iframe-section {
+  background: white;
+  border: 1px solid #e1e5eb;
+  border-radius: 8px;
+  padding: 22px;
+}
+
+.iframe-section h3 {
+  color: #263b63;
+  margin-bottom: 18px;
+}
+
+.iframe-display {
+  display: block;
+  width: 100%;
+  height: 400px;
+  border: 1px solid #d5dce5;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.iframe-url-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.iframe-url-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.iframe-note {
+  margin-top: 12px;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .iframes-page {
+    padding: 15px;
+  }
+
+  .iframe-url-form {
+    flex-direction: column;
+  }
+
+  .iframe-display {
+    height: 300px;
+  }
+}

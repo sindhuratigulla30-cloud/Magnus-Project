@@ -1,0 +1,196 @@
+
+.tooltips-page {
+  padding: 25px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.tooltips-heading {
+  margin-bottom: 30px;
+}
+
+.tooltips-heading h2 {
+  color: #263238;
+  margin-bottom: 8px;
+}
+
+.tooltips-heading p,
+.tooltip-section p {
+  color: #667085;
+  font-size: 14px;
+}
+
+.tooltip-section {
+  padding: 22px;
+  margin-bottom: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.tooltip-section h3 {
+  color: #344054;
+  margin-bottom: 10px;
+}
+
+.tooltip-examples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 35px;
+  padding: 45px 15px;
+}
+
+.tooltip-wrapper {
+  position: relative;
+  display: inline-flex;
+}
+
+.tooltip-button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 5px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.tooltip-button:hover {
+  background: #1d4ed8;
+}
+
+.tooltip-text {
+  position: absolute;
+  z-index: 10;
+  width: max-content;
+  max-width: 190px;
+  padding: 9px 12px;
+  border-radius: 5px;
+  background: #263238;
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+
+.tooltip-wrapper:hover .tooltip-text,
+.tooltip-wrapper:focus-within .tooltip-text {
+  opacity: 1;
+  visibility: visible;
+}
+
+.tooltip-top .tooltip-text {
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tooltip-bottom .tooltip-text {
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tooltip-left .tooltip-text {
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.tooltip-right .tooltip-text {
+  left: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.click-tooltip-container {
+  margin-top: 20px;
+}
+
+.click-tooltip-message {
+  max-width: 400px;
+  margin-top: 15px;
+  padding: 15px;
+  border-left: 4px solid #2563eb;
+  border-radius: 5px;
+  background: #eff6ff;
+  color: #344054;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.info-tooltip-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.info-tooltip-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #344054;
+  font-size: 14px;
+}
+
+.info-icon-wrapper {
+  position: relative;
+  display: inline-flex;
+}
+
+.info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #64748b;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: help;
+}
+
+.info-tooltip-text {
+  position: absolute;
+  z-index: 10;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  width: 190px;
+  padding: 9px 12px;
+  border-radius: 5px;
+  background: #263238;
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50%);
+  transition: opacity 0.2s ease;
+}
+
+.info-icon-wrapper:hover .info-tooltip-text,
+.info-icon-wrapper:focus-within .info-tooltip-text {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 600px) {
+  .tooltips-page {
+    padding: 15px;
+  }
+
+  .tooltip-section {
+    padding: 15px;
+  }
+
+  .tooltip-examples {
+    gap: 35px 20px;
+    justify-content: center;
+  }
+}
